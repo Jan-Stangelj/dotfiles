@@ -3,7 +3,27 @@
   "providers": {
     "llama.cpp": {
       "modelOverrides": {
-        "Qwen3.8-27B-UD-IQ4_XS.gguf": {
+        "Qwen3.8-27B": {
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": null,
+            "low": "low",
+            "medium": "medium",
+            "high": null,
+            "xhigh": "xhigh",
+            "max": null
+          },
+          "compat": {
+            "thinkingFormat": "chat-template",
+            "chatTemplateKwargs": {
+              "enable_thinking": { "$var": "thinking.enabled" },
+              "preserve_thinking": true,
+              "reasoning_effort": { "$var": "thinking.effort", "omitWhenOff": true }
+            }
+          }
+        },
+        "Qwen3.8-Flash-Next": {
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "off",
