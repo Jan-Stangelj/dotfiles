@@ -5,7 +5,8 @@
   "summaryModel": "current",
   "queryRewriteModel": "current",
   "ssrf": {
-    "allowRanges": ["100.90.139.71/32"]
+    "allowRanges": [
+      "100.90.139.71/32"
+    ]
   }
 }
-

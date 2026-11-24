@@ -33,7 +33,7 @@
 
     font: "AdwaitaMono Nerd Font 9";
 
-    spacing: 1;
+    spacing: 1px;
 }
 
 

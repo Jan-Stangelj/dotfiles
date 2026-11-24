@@ -178,9 +178,9 @@ client.background       #00090D
 
 # Window borders
 
-for_window [class=".*"] border pixel 2
+for_window [class=".*"] border pixel 1
 
-gaps inner 2
+gaps inner 0
 gaps outer 0
 
 # Compositor for transparency
