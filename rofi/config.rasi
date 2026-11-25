@@ -4,13 +4,13 @@
  **/
 
 * {
-    background:                  #5F00090D;
+    background:                  rgba(0, 9, 13, 53%);
     foreground:                  rgba(217, 195, 169, 100%);
 
-    normal-background:           #5F00090D;
+    normal-background:           rgba(0, 9, 13, 53%);
     normal-foreground:           rgba(217, 195, 169, 100%);
 
-    alternate-normal-background: #5F26261D;
+    alternate-normal-background: rgba(0, 9, 13, 53%);
     alternate-normal-foreground: rgba(217, 195, 169, 100%);
 
     selected-normal-background:  rgba(38, 38, 29, 53%);
@@ -63,7 +63,7 @@ element-text selected {
 }
 
 window {
-    background-color: #5F00090D;
+    background-color: rgba(0, 9, 13, 75%);
     border-color: #D9C3A9;
 }
 
