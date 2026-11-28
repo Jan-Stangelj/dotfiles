@@ -5,13 +5,12 @@
 #         alpha  0-100    note      (the one opacity for translucent surfaces)
 
 # surfaces
-background   #00090D   window / terminal / bar / lock background
-surface      #26261D   inactive windows, selected rofi row, bar alternate
+background   #0D0D0D   window / terminal / bar / lock background
+surface      #1C2F40   inactive windows, selected rofi row, bar alternate
 
 # text
-foreground   #D9C3A9   primary text (polybar "primary")
-muted        #8C775D   prompt + dim accent (rofi prompt, active foreground)
-accent       #BFAB93   accent — not used by any config yet
+foreground   #F2F2F2   primary text (polybar "primary")
+muted        #305473   prompt + dim accent (rofi prompt, active foreground)
 disabled     #707880   disabled text, unfocused titles, lock-screen date
 
 # semantics
@@ -20,4 +19,4 @@ success      #7FB069   success / verified (lock key highlight + "verifying")
 
 # transparency -- every translucent surface uses this single value:
 # polybar bar background + alternate, rofi backgrounds + window, alacritty opacity
-alpha        80
+alpha        90

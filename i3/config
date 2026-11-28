@@ -162,7 +162,7 @@ exec polybar
 exec_always xrandr --rate 180
 
 # Apply wallpaper
-exec_always feh --bg-fill ~/dotfiles/bg.png
+exec_always feh --bg-fill ~/dotfiles/combine_chasm_2.png
 
 # Window colors -- generated from ../palette by gen_colors.sh
 include colors.conf
