@@ -1,36 +1,11 @@
 /**
  * Custom theme based on Rofi 2.0.0 default
- * Colors matched to Polybar/i3 theme
+ * Colours come from colors.rasi (generated from ../palette).
  **/
 
+@import "colors.rasi"
+
 * {
-    background:                  rgba(0, 9, 13, 53%);
-    foreground:                  rgba(217, 195, 169, 100%);
-
-    normal-background:           rgba(0, 9, 13, 53%);
-    normal-foreground:           rgba(217, 195, 169, 100%);
-
-    alternate-normal-background: rgba(0, 9, 13, 53%);
-    alternate-normal-foreground: rgba(217, 195, 169, 100%);
-
-    selected-normal-background:  rgba(38, 38, 29, 53%);
-    selected-normal-foreground:  rgba(217, 195, 169, 100%);
-
-    active-background:           rgba(0, 9, 13, 53%);
-    active-foreground:           rgba(140, 119, 93, 100%);
-
-    selected-active-background:  rgba(140, 119, 93, 100%);
-    selected-active-foreground:  rgba(0, 9, 13, 100%);
-
-    urgent-background:           rgba(0, 9, 13, 53%);
-    urgent-foreground:           rgba(165, 66, 66, 100%);
-
-    selected-urgent-background:  rgba(165, 66, 66, 100%);
-    selected-urgent-foreground:  rgba(217, 195, 169, 100%);
-
-    separatorcolor:              rgba(112, 120, 128, 100%);
-    border-color:                rgba(217, 195, 169, 100%);
-
     font: "AdwaitaMono Nerd Font 9";
 
     spacing: 1px;
@@ -38,46 +13,46 @@
 
 
 element {
-    text-color: #D9C3A9;
+    text-color: @col-foreground;
 }
 
 element normal.normal {
-    text-color: #D9C3A9;
+    text-color: @col-foreground;
 }
 
 element alternate.normal {
-    text-color: #D9C3A9;
+    text-color: @col-foreground;
 }
 
 element selected.normal {
-    background-color: #26261D;
-    text-color: #D9C3A9;
+    background-color: @col-surface;
+    text-color: @col-foreground;
 }
 
 element-text {
-    text-color: #D9C3A9;
+    text-color: @col-foreground;
 }
 
 element-text selected {
-    text-color: #D9C3A9;
+    text-color: @col-foreground;
 }
 
 window {
-    background-color: rgba(0, 9, 13, 75%);
-    border-color: #D9C3A9;
+    background-color: @col-background-trans;
+    border-color: @col-foreground;
 }
 
 inputbar {
-    text-color: #D9C3A9;
+    text-color: @col-foreground;
 }
 
 entry {
-    text-color: #D9C3A9;
-    placeholder-color: #707880;
+    text-color: @col-foreground;
+    placeholder-color: @col-disabled;
 }
 
 prompt {
-    text-color: #8C775D;
+    text-color: @col-muted;
 }
 
 

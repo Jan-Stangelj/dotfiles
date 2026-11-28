@@ -19,10 +19,6 @@ font pango:AdwaitaMono Nerd Font 9
 # text rendering and scalability on retina/hidpi displays (thanks to pango).
 #font pango:DejaVu Sans Mono 8
 
-# Start XDG autostart .desktop files using dex. See also
-# https://wiki.archlinux.org/index.php/XDG_Autostart
-exec --no-startup-id dex --autostart --environment i3
-
 # The combination of xss-lock, nm-applet and pactl is a popular choice, so
 # they are included here as an example. Modify as you see fit.
 
@@ -156,6 +152,7 @@ mode "resize" {
         bindsym $mod+r mode "default"
 }
 
+# Resizing
 bindsym $mod+r mode "resize"
 
 # Better i3-bar
@@ -164,30 +161,18 @@ exec polybar
 # Apply screen settings
 exec_always xrandr --rate 180
 
-# apply wallpaper
+# Apply wallpaper
 exec_always feh --bg-fill ~/dotfiles/bg.png
 
-# Window colors
-client.focused          #FFD9C3A9 #FFD9C3A9 #FFD9C3A9 #FFD9C3A9 #FFD9C3A9
-client.focused_inactive #26261D   #26261D   #FFD9C3A9 #707880   #26261D
-client.unfocused        #26261D   #26261D   #707880   #707880   #26261D
-client.urgent           #A54242   #A54242   #FFD9C3A9 #A54242   #A54242
-client.placeholder      #26261D   #26261D   #707880   #707880   #26261D
-
-client.background       #00090D
+# Window colors -- generated from ../palette by gen_colors.sh
+include colors.conf
 
 # Window borders
-
 for_window [class=".*"] border pixel 1
 
-gaps inner 0
-gaps outer 0
-
-# Compositor for transparency
+# Compositor
 exec --no-startup-id picom
 
+# Locking
 exec --no-startup-id xss-lock --transfer-sleep-lock -- ~/.config/i3/lock.sh
-
 bindsym $mod+Delete exec --no-startup-id ~/.config/i3/lock.sh
-
-exec pasystray

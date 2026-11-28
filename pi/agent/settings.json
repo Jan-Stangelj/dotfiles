@@ -1,8 +1,8 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.6.1",
   "theme": "dark",
-  "defaultProvider": "llama.cpp",
-  "defaultModel": "Qwen3.8-Flash-Next",
+  "defaultProvider": "deepseek",
+  "defaultModel": "deepseek-flash",
   "packages": [
     "npm:pi-web-access"
   ],

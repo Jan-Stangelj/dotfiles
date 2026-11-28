@@ -1,0 +1,23 @@
+# Colour palette -- single source of truth. Parsed by gen_colors.sh, which
+# regenerates i3/colors.conf, i3/colors.sh, polybar/colors.ini, rofi/colors.rasi
+# and alacritty/colors.toml. Edit here, run ./gen_colors.sh, reload the app.
+# Format: name   #RRGGBB  note      (colours)
+#         alpha  0-100    note      (the one opacity for translucent surfaces)
+
+# surfaces
+background   #00090D   window / terminal / bar / lock background
+surface      #26261D   inactive windows, selected rofi row, bar alternate
+
+# text
+foreground   #D9C3A9   primary text (polybar "primary")
+muted        #8C775D   prompt + dim accent (rofi prompt, active foreground)
+accent       #BFAB93   accent — not used by any config yet
+disabled     #707880   disabled text, unfocused titles, lock-screen date
+
+# semantics
+alert        #A54242   urgent / error (i3 urgent, rofi urgent, lock Ctrl-U / wrong)
+success      #7FB069   success / verified (lock key highlight + "verifying")
+
+# transparency -- every translucent surface uses this single value:
+# polybar bar background + alternate, rofi backgrounds + window, alacritty opacity
+alpha        80

@@ -1,17 +1,20 @@
 #!/bin/sh
 
+# Colours come from colors.sh (generated from ../palette by gen_colors.sh).
+. "$(dirname "$0")/colors.sh"
+
 exec i3lock \
-    --color=00090D \
-    --inside-color=00090D \
-    --ring-color=D9C3A9 \
-    --line-color=00090D \
-    --separator-color=00090D \
-    --keyhl-color=7FB069 \
-    --bshl-color=A54242 \
-    --verif-color=7FB069 \
-    --wrong-color=A54242 \
-    --time-color=D9C3A9 \
-    --date-color=707880 \
+    --color="$COL_BACKGROUND" \
+    --inside-color="$COL_BACKGROUND" \
+    --ring-color="$COL_FOREGROUND" \
+    --line-color="$COL_BACKGROUND" \
+    --separator-color="$COL_BACKGROUND" \
+    --keyhl-color="$COL_SUCCESS" \
+    --bshl-color="$COL_ALERT" \
+    --verif-color="$COL_SUCCESS" \
+    --wrong-color="$COL_ALERT" \
+    --time-color="$COL_FOREGROUND" \
+    --date-color="$COL_DISABLED" \
     --time-str="%H:%M" \
     --date-str="%a, %d %b" \
     --clock \
@@ -24,4 +27,3 @@ exec i3lock \
     --date-size=18 \
     --verif-text="verifying..." \
     --wrong-text="incorrect password"
-

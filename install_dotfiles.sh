@@ -3,6 +3,9 @@ set -euo pipefail
 
 DOTFILES_DIR="$HOME/dotfiles"
 
+# Regenerate the per-app colour files from palette
+"$DOTFILES_DIR/gen_colors.sh"
+
 # Folders in ~/.config to symlink (repo name == home name)
 config_folders=(i3 picom polybar rofi alacritty)
 
