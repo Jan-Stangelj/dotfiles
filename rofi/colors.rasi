@@ -11,14 +11,14 @@
     col-alert: rgba(165,66,66,100%);
     col-success: rgba(127,176,105,100%);
 
-    /* same colours at the palette alpha (90%) */
-    col-background-trans: rgba(13,13,13,90%);
-    col-surface-trans: rgba(28,47,64,90%);
-    col-foreground-trans: rgba(242,242,242,90%);
-    col-muted-trans: rgba(48,84,115,90%);
-    col-disabled-trans: rgba(112,120,128,90%);
-    col-alert-trans: rgba(165,66,66,90%);
-    col-success-trans: rgba(127,176,105,90%);
+    /* same colours at the palette alpha (80%) */
+    col-background-trans: rgba(13,13,13,80%);
+    col-surface-trans: rgba(28,47,64,80%);
+    col-foreground-trans: rgba(242,242,242,80%);
+    col-muted-trans: rgba(48,84,115,80%);
+    col-disabled-trans: rgba(112,120,128,80%);
+    col-alert-trans: rgba(165,66,66,80%);
+    col-success-trans: rgba(127,176,105,80%);
 
     /* semantic roles */
     background: @col-background-trans;

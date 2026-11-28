@@ -19,4 +19,4 @@ success      #7FB069   success / verified (lock key highlight + "verifying")
 
 # transparency -- every translucent surface uses this single value:
 # polybar bar background + alternate, rofi backgrounds + window, alacritty opacity
-alpha        90
+alpha        80
