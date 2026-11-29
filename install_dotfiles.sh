@@ -5,7 +5,7 @@ DOTFILES_DIR="$HOME/dotfiles"
 
 "$DOTFILES_DIR/gen_colors.sh"
 
-config_folders=(i3 picom polybar rofi alacritty)
+config_folders=(i3 picom polybar rofi alacritty nvim)
 
 link() {
     local src="$1"

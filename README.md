@@ -1,6 +1,6 @@
 # dotfiles
 
-Arch Linux / X11 desktop: i3, polybar, rofi, picom, alacritty. Expects to live
+Arch Linux / X11 desktop: i3, polybar, rofi, picom, alacritty, nvim. Expects to live
 in `~/dotfiles` (hardcoded in `i3/config` for the wallpaper and in
 `install_dotfiles.sh`).
 
@@ -64,4 +64,5 @@ polybar/     config.ini, colors.ini
 rofi/        config.rasi, colors.rasi
 picom/       picom.conf
 alacritty/   alacritty.toml, colors.toml
+nvim/        init.lua
 ```
