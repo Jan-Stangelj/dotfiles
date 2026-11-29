@@ -40,15 +40,4 @@ for folder in "${config_folders[@]}"; do
     link "$DOTFILES_DIR/$folder" "$HOME/.config/$folder"
 done
 
-# Symlink ~ folders where repo name != home name
-link "$DOTFILES_DIR/pi" "$HOME/.pi"
-
-# Symlink VSCodium settings
-mkdir -p "$HOME/.config/VSCodium/User"
-link "$DOTFILES_DIR/vscodium-settings.json" \
-     "$HOME/.config/VSCodium/User/settings.json"
-
-# Install VSCodium extensions
-xargs -r -n 1 codium --install-extension < vscodium-extensions.txt
-
 echo "Done."

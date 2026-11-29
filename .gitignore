@@ -1,6 +1,0 @@
-# pi agent: local runtime state, never track
-pi/agent/sessions/
-pi/agent/auth.json
-pi/agent/models-store.json
-pi/agent/web-search-cache/
-pi/agent/bin/

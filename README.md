@@ -1,8 +1,8 @@
 # dotfiles
 
-Arch Linux / X11 desktop: i3, polybar, rofi, picom, alacritty, plus a VSCodium
-config and my pi agent settings. Expects to live in `~/dotfiles` (hardcoded in
-`i3/config` for the wallpaper and in `install_dotfiles.sh`).
+Arch Linux / X11 desktop: i3, polybar, rofi, picom, alacritty. Expects to live
+in `~/dotfiles` (hardcoded in `i3/config` for the wallpaper and in
+`install_dotfiles.sh`).
 
 ## Packages
 
@@ -12,8 +12,7 @@ sudo pacman -S i3-wm polybar rofi ttf-adwaitamono-nerd picom feh alacritty \
                pasystray network-manager-applet
 ```
 
-`vscodium-bin` (or any `codium` in `$PATH`) is needed for the VSCodium half,
-`pipewire-pulse`/`pulseaudio` for the volume keys (`pactl`).
+`pipewire-pulse`/`pulseaudio` is needed for the volume keys (`pactl`).
 
 ## Install
 
@@ -23,8 +22,8 @@ git clone <repo> ~/dotfiles
 ```
 
 The script regenerates colours, then symlinks the config folders into
-`~/.config/` and `pi/` to `~/.pi`. It refuses to overwrite anything that is not
-already a symlink, so move existing configs out of the way first.
+`~/.config/`. It refuses to overwrite anything that is not already a symlink,
+so move existing configs out of the way first.
 
 ## Colours
 
@@ -65,11 +64,4 @@ polybar/     config.ini, colors.ini
 rofi/        config.rasi, colors.rasi
 picom/       picom.conf
 alacritty/   alacritty.toml, colors.toml
-pi/          agent/AGENTS.md, settings.json, models.json, web-search.json
-vscodium-settings.json, vscodium-extensions.txt
 ```
-
-## Not tracked
-
-`pi/agent/` runtime state (sessions, auth, model cache, search cache) and
-`pi/agent/bin/` are ignored — see `.gitignore`.
