@@ -1,40 +1,15 @@
-/**
- * Custom theme based on Rofi 2.0.0 default
- * Colours come from colors.rasi (generated from ../palette).
- **/
+/* Rofi theme; colours from colors.rasi (generated from ../palette). */
 
 @import "colors.rasi"
 
 * {
     font: "AdwaitaMono Nerd Font 9";
-
     spacing: 1px;
-}
-
-
-element {
-    text-color: @col-foreground;
-}
-
-element normal.normal {
-    text-color: @col-foreground;
-}
-
-element alternate.normal {
     text-color: @col-foreground;
 }
 
 element selected.normal {
     background-color: @col-surface;
-    text-color: @col-foreground;
-}
-
-element-text {
-    text-color: @col-foreground;
-}
-
-element-text selected {
-    text-color: @col-foreground;
 }
 
 window {
@@ -42,19 +17,13 @@ window {
     border-color: @col-foreground;
 }
 
-inputbar {
-    text-color: @col-foreground;
-}
-
 entry {
-    text-color: @col-foreground;
     placeholder-color: @col-disabled;
 }
 
 prompt {
     text-color: @col-muted;
 }
-
 
 listview {
     spacing: 1px;
