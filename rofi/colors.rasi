@@ -2,14 +2,14 @@
 
 * {
     col-background: rgba(13,13,13,100%);
-    col-surface: rgba(28,47,64,100%);
-    col-foreground: rgba(242,242,242,100%);
-    col-muted: rgba(48,84,115,100%);
-    col-disabled: rgba(112,120,128,100%);
-    col-alert: rgba(165,66,66,100%);
-    col-success: rgba(127,176,105,100%);
+    col-surface: rgba(76,86,106,100%);
+    col-foreground: rgba(216,222,233,100%);
+    col-muted: rgba(94,129,172,100%);
+    col-disabled: rgba(129,161,193,100%);
+    col-alert: rgba(191,97,106,100%);
+    col-success: rgba(163,190,140,100%);
 
-    col-background-trans: rgba(13,13,13,80%);
+    col-background-trans: rgba(13,13,13,85%);
 
     background: @col-background-trans;
     foreground: @col-foreground;

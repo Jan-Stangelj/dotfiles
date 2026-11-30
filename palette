@@ -1,11 +1,11 @@
 background   #0D0D0D   window / terminal / bar / lock background
-surface      #1C2F40   inactive windows, selected rofi row, bar alternate
+surface      #4C566A   inactive windows, selected rofi row, bar alternate
 
-foreground   #F2F2F2   primary text (polybar "primary")
-muted        #305473   prompt + dim accent (rofi prompt, active foreground)
-disabled     #707880   disabled text, unfocused titles, lock-screen date
+foreground   #D8DEE9   primary text (polybar "primary")
+muted        #5E81AC   prompt + dim accent (rofi prompt, active foreground)
+disabled     #81A1C1   disabled text, unfocused titles, lock-screen date
 
-alert        #A54242   urgent / error (i3 urgent, rofi urgent, lock Ctrl-U / wrong)
-success      #7FB069   success / verified (lock key highlight + "verifying")
+alert        #BF616A   urgent / error (i3 urgent, rofi urgent, lock Ctrl-U / wrong)
+success      #A3BE8C   success / verified (lock key highlight + "verifying")
 
-alpha        80
+alpha        85

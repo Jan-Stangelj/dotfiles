@@ -2,7 +2,7 @@
 
 [colors.primary]
 background = "#0D0D0D"
-foreground = "#F2F2F2"
+foreground = "#D8DEE9"
 
 [window]
-opacity = 0.80
+opacity = 0.85
