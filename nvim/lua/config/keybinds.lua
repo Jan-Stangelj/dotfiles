@@ -1,10 +1,5 @@
 vim.g.mapleader = " "
 
+-- Quickly get to file explorer, save the file or both
 vim.keymap.set("n", "<leader>cd", vim.cmd.Ex)
-
--- Auto-pairs
-vim.keymap.set("i", "(", "()<Left>")
-vim.keymap.set("i", "[", "[]<Left>")
-vim.keymap.set("i", "{", "{}<Left>")
-vim.keymap.set("i", '"', '""<Left>')
-vim.keymap.set("i", "'", "''<Left>")
+vim.keymap.set("n", "<leader>w", vim.cmd.write)
