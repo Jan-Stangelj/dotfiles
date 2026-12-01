@@ -7,3 +7,6 @@ vim.keymap.set("n", "<leader>w", vim.cmd.write)
 
 -- Terminal acess
 vim.keymap.set("n", "<leader>t", function() vim.cmd.terminal(); vim.cmd("startinsert") end)
+
+-- Quickly open LSP errors
+vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float)
