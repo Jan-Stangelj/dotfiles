@@ -4,6 +4,8 @@ vim.pack.add({
   "https://github.com/rafamadriz/friendly-snippets",
 })
 
+require("blink.cmp").build():pwait()
+
 require("blink.cmp").setup({
   keymap = { preset = "default" },
 
